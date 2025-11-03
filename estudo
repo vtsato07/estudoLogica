@@ -1,0 +1,64 @@
+programa {
+  funcao inicio() {
+    real quilometros, metros, centimetros, horas, minutos, segundos
+    inteiro opt = 0
+      
+      enquanto(opt!=5) {
+
+      escreva("Escolha a opção de conversão desejada: ", "\n")
+      escreva("[1] Quilômetros para metros: ", "\n")
+      escreva("[2] Metros para centímetors: ", "\n")
+      escreva("[3] Horas para minutos: ", "\n")
+      escreva("[4] Minutos para segundos: ", "\n")
+      escreva("[5] Sair ", "\n")
+      leia(opt)
+      
+    escolha(opt) {
+          caso 1:
+            escreva("Digite o valor em quilômetros: ")
+          leia(quilometros)
+            escreva("Isso equivale a: ", km_para_metros(quilometros), " metros\n")
+          pare
+          caso 2:
+            escreva("Digite o valor em metros: ")
+            leia(metros)
+            escreva("Isso equivale a: ", metros_para_centimetros(metros), " centímetros\n")
+          pare
+          caso 3:
+            escreva("Digite o valor em horas: ")
+            leia(horas)
+            escreva("Isso equivale a: ", horas_para_minutos(horas), " minutos\n")
+          pare
+          caso 4:
+            escreva("Digite o valor em minutos: ")
+            leia(minutos)
+            escreva("Isso equivale a: ", minutos_para_segundos(minutos), " segundos\n")
+          pare
+          caso 5:
+            escreva("Saindo do programa...\n")
+          pare
+      
+      }//fecha escolha/caso
+    }//fecha enquanto
+  }//fecha funcao inicio
+
+    funcao real km_para_metros(real quilometros) {
+      real metros = quilometros * 1000
+      retorne metros
+      }
+
+    funcao real metros_para_centimetros(real metros) {
+      real centimetros = metros * 100
+      retorne centimetros
+      }
+
+    funcao real horas_para_minutos(real horas) {
+      real minutos = horas * 60
+      retorne minutos
+      }
+
+    funcao real minutos_para_segundos(real minutos) {
+      real segundos = minutos * 60
+      retorne segundos
+      }
+}//fecha programa
